@@ -1,4 +1,4 @@
-# Paulo Pupim
+## Paulo Pupim
 
 ### 💻 Desenvolvedor em formação com foco em backend (Java + Spring Boot)
 Atualmente cursando formação técnica em Desenvolvimento de Sistemas e
